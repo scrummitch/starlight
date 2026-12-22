@@ -1,5 +1,11 @@
 # @astrojs/starlight
 
+## 0.43.5
+
+### Patch Changes
+
+- [#4516](https://github.com/withastro/starlight/pull/4516) [`58e67d8`](https://github.com/withastro/starlight/commit/58e67d80ca96778896445c9c84ce2090a7568b1d) Thanks [@RealThanhNguyxn](https://github.com/RealThanhNguyxn)! - Fixes built-in UI translations not being used for locales with a language tag including a numeric region or a script, such as `es-419` or `zh-Hant`.
+
 ## 0.43.4
 
 ### Patch Changes
